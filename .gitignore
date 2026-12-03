@@ -15,3 +15,6 @@ runs/
 .DS_Store
 Thumbs.db
 .vscode/
+models/
+videos/
+app/modelo.onnx
