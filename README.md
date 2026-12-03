@@ -129,9 +129,9 @@ python src/evaluar.py && python src/exportar_onnx.py
 - El paso 4 limpia el dataset (`data/limpio/`) y entrena el modelo final (`models/best.pth`).
 - Entrenamiento en Google Colab (GPU). Los notebooks `src/Entrenamiento.ipynb` y `src/Experimentos.ipynb` se ejecutaron en Colab para los calculos más pesados. Con `EN_COLAB = True` (primera celda) el notebook pide subir el dataset limpio y descarga `best.pth` al terminar. En una máquina local con GPU poner `EN_COLAB = False`. En CPU funciona pero es mucho más lento.
 - La limpieza, la evaluación, la exportación a ONNX y la demo se ejecutaron en una PC local sin GPU.
-- Si no quieres reentrenar, descarga los pesos ya entrenados desde el [Release]pendiente y colócalos en `models/best.pth`
+- Si no quieres reentrenar, descarga los pesos ya entrenados desde el [Release](https://github.com/christiandominguez5772-glitch/Proyecto_Deteccion_Meteoros/releases/tag/v1.0) y colócalos en `models/best.pth`
 - El paso 5 genera las métricas en `docs/` y el modelo `app/modelo.onnx`.
-- Los notebooks de `notebooks/` y `eval/` (exploración, robustez, auditoría por subgrupos) se pueden abrir y ejecutar en orden.
+- Los notebooks de `notebooks/` y `eval/` (exploración, robustez, auditoría por subgrupos, interpretabilidad) se pueden abrir y ejecutar en orden.
 
 
 ## 7. Cómo correr la demo
@@ -164,7 +164,7 @@ Ver también [`MODEL_CARD.md`](MODEL_CARD.md).
 
 ## 10. Uso de IA generativa y créditos
 
-- IA generativa: Claude para desarrollo de código y revisiones (feedback).
+- IA generativa: Claude para desarrollo de código, revisiones (feedback) y documentación más formal.
 - Dataset: Shirasuna, V. Y., & Gradvohl, A. L. S. (2023). Image dataset for the creation of an automatic system for meteor fall detection (Version 0.1) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.7830132
 - Modelos preentrenados: EfficientNet-B0 y ResNet-18 de `torchvision` con pesos de ImageNet.
 - Librerías: PyTorch, torchvision, scikit-learn, OpenCV, ONNX Runtime, matplotlib.
