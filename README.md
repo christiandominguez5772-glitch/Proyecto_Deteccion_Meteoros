@@ -27,7 +27,7 @@ Christian Alejandro Dominguez Garcia - 221457728
 - Limpieza: todo se convierte a escala de grises. 
 - Partición: 70 / 15 / 15 con semilla 42 - 4,897 entrenamiento, 1,049 validación, 1,051 prueba.
 
-Ficha completa del conjunto: [`docs/datasheet.md`]pendiente
+Ficha completa del conjunto: [`docs/datasheet.md`](docs/datasheet.md)
 
 ```bash
 python data/descarga_dataset.py   # descarga Meteors.zip a data/
@@ -148,7 +148,7 @@ En pantalla se muestra la etiqueta (METEORO / POSIBLE / SIN METEORO), la probabi
 
 ## 8. Video de respaldo
 
-pendiente también aaa
+[Aplicación en video](https://drive.google.com/file/d/1krYz98mFhoeskAWWLoEfhWKc_pF1vaFZ/view?usp=sharing)
 
 ## 9. Limitaciones
 
