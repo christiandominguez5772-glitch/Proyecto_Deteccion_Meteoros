@@ -1,8 +1,13 @@
-torch
-torchvision
-numpy
-pillow
-opencv-python
-scikit-learn
-matplotlib
-tqdm
+python = 3.13.12
+torch==2.15.0
+torchvision==0.29.2
+numpy==2.5.5
+pillow==13.0.0
+opencv-python==5.1.0.95
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pandas==3.1.2
+onnx==1.23.2
+onnxruntime==1.32.0
+nbconvert==7.17.2
+ipykernel==7.4.0
