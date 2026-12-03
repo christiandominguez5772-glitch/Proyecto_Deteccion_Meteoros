@@ -18,3 +18,5 @@ Thumbs.db
 models/
 videos/
 app/modelo.onnx
+docs/errores_test
+*.csv
